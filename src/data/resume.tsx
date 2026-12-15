@@ -16,7 +16,13 @@ import { GoogleCloud } from "@/components/ui/svgs/gcp";
 import { Unreal } from "@/components/ui/svgs/unreal";
 
 
+const genesisShiftUrl = "https://celestialdev.itch.io/genesis-shift";
+
 export const DATA = {
+  upcomingGames: [
+    { title: "Battle Hour", itchUrl: null },
+    { title: "Genesis Shift", itchUrl: genesisShiftUrl },
+  ],
   name: "Narendra Kumar Jha",
   initials: "NKJ",
   url: "https://dillion.io",
@@ -276,7 +282,7 @@ export const DATA = {
     },
     {
       title: "Genesis-Shift",
-      href: "https://celestialdev.itch.io/genesis-shift",
+      href: genesisShiftUrl,
       dates: "",
       active: true,
       description:
