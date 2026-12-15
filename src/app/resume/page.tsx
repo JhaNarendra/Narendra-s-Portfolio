@@ -5,8 +5,8 @@ import { ArrowLeft, Download, ExternalLink, FileText } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Resume | Narendra Kumar Jha",
-  description: "Professional resume of Narendra Kumar Jha, Unity XR & Multiplayer Developer. View, print, or download the PDF.",
+  title: "Resume",
+  description: "Professional resume of Narendra Kumar Jha, Unity Game & XR Developer. View, print, or download the PDF.",
 };
 
 const BLUR_FADE_DELAY = 0.04;
@@ -39,7 +39,7 @@ export default function ResumePage() {
               </a>
             </Button>
             <Button asChild variant="default" size="sm" className="gap-1.5 rounded-lg" id="btn-download-pdf">
-              <a href={resumeUrl} download="Narendra_Jha_XR_Multiplayer_Engineer_Resume.pdf">
+              <a href={resumeUrl} download="Narendra_Kumar_Jha_Unity_XR_Games.pdf">
                 <Download className="h-3.5 w-3.5" />
                 <span>Download</span>
               </a>
@@ -83,7 +83,7 @@ export default function ResumePage() {
               </a>
             </Button>
             <Button asChild variant="outline" size="lg" className="w-full gap-2 rounded-xl" id="btn-mobile-download">
-              <a href={resumeUrl} download="Narendra_Jha_XR_Multiplayer_Engineer_Resume.pdf">
+              <a href={resumeUrl} download="Narendra_Kumar_Jha_Unity_XR_Games.pdf">
                 <Download className="h-4 w-4" />
                 Download PDF
               </a>

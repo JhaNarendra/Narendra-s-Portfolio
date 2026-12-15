@@ -25,11 +25,11 @@ export const DATA = {
   ],
   name: "Narendra Kumar Jha",
   initials: "NKJ",
-  url: "https://dillion.io",
-  location: "Greater Noida,Uttar Pradesh India",
+  url: "https://narendra-portfolio-zeta.vercel.app",
+  location: "Greater Noida, Uttar Pradesh, India",
   locationLink: "https://maps.app.goo.gl/zBADCBLPsBV9LJje6",
   description:
-    "A software engineer turned into a Unity XR & Multiplayer Developer with a passion for building immersive and interactive experiences.",
+    "Unity and C# developer building multiplayer games, mobile AR and interactive VR experiences. Watch gameplay and Meta Quest 2 demos, or play Genesis Shift.",
   summary:
     "My creative coding journey began in 2019 during my B.Tech studies. After exploring various programming languages, I quickly pivoted to the creative 3D industry, mastering Unity to build AR, VR, and video game applications. Throughout university, I actively competed in hackathons and mentored fellow students. By 2022, I officially entered the industry, collaborating tightly with enterprise companies and Web3 blockchain developers. Transitioning from academia to shipped commercial products taught me how to architect complex systems, manage robust pipelines, and deliver highly-optimized interactive experiences in a professional, organized manner.",
   avatarUrl: "/me.jpeg",
