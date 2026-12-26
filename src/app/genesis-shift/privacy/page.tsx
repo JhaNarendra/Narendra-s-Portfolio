@@ -43,7 +43,10 @@ export default function PrivacyPage() {
       <p>
         Unity Gaming Services processes your player ID and network information,
         including your IP address, to connect you to these services and handle
-        game requests. The game uses authenticated requests and limits changes
+        game requests. When restoring a session, Unity Authentication may also
+        receive an installation ID that identifies this copy of the game.
+        The game uses HTTPS to encrypt data in transit to Unity services.
+        It uses authenticated requests and limits changes
         to protected records to server-side operations. See the{" "}
         <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>{" "}
         for details of Unity’s practices.
